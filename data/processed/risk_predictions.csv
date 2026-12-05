@@ -1,48 +1,48 @@
 region_id,name,country,lat,lon,endemic_focus,mean_temp_14d,min_temp_14d,max_temp_14d,mean_humidity_14d,total_precip_14d,vectorial_capacity_proxy,breeding_site_index,risk_score,risk_tier
-DEL,New Delhi,India,28.6139,77.209,Dengue/Chikungunya,18.21,16.7,20.0,69.67,0.6,0.3122,0.0,0.3083,Low
-BOM,Mumbai,India,19.076,72.8777,Dengue/Malaria,27.63,26.1,28.8,53.86,0.0,0.5385,0.0,0.5259,Medium
-CCU,Kolkata,India,22.5726,88.3639,Dengue/Malaria,22.74,20.7,25.6,72.76,5.0,0.6222,0.0,0.6225,Medium
-MAA,Chennai,India,13.0827,80.2707,Dengue/Chikungunya,26.63,25.3,28.4,75.62,60.6,0.7525,0.306,0.7723,High
-BLR,Bengaluru,India,12.9716,77.5946,Dengue,22.66,21.2,24.8,65.1,22.9,0.5534,0.0,0.5417,Medium
-HYD,Hyderabad,India,17.385,78.4867,Dengue/Malaria,24.59,21.1,26.4,61.1,6.2,0.5779,0.0,0.5626,Medium
-AMD,Ahmedabad,India,23.0225,72.5714,Dengue/Malaria,25.42,24.1,26.2,42.33,0.0,0.4117,0.0,0.4203,Medium
-PNQ,Pune,India,18.5204,73.8567,Dengue/Zika,25.08,22.5,26.4,49.76,0.0,0.4789,0.0,0.4856,Medium
-JAI,Jaipur,India,26.9124,75.7873,Dengue/Malaria,19.76,18.0,22.2,55.95,0.0,0.3448,0.0,0.3484,Low
-LKO,Lucknow,India,26.8467,80.9462,Dengue/JE,19.35,18.3,21.5,67.1,0.0,0.3856,0.0,0.3887,Medium
-PAT,Patna,India,25.5941,85.1376,Dengue/Kala-azar,19.63,18.1,22.5,73.71,1.6,0.4448,0.0,0.4554,Medium
-GAU,Guwahati,India,26.1445,91.7362,Malaria/JE,19.78,17.7,22.2,82.57,38.8,0.5105,0.088,0.5112,Medium
-TRV,Thiruvananthapuram,India,8.5241,76.9366,Dengue/Chikungunya,27.62,25.9,28.6,76.29,53.8,0.7628,0.238,0.7785,High
-BBI,Bhubaneswar,India,20.2961,85.8245,Malaria/Dengue,23.61,21.9,26.0,76.95,3.2,0.695,0.0,0.7189,High
-BKK,Bangkok,Thailand,13.7563,100.5018,Dengue,29.8,27.4,31.5,65.05,25.2,0.6285,0.0,0.6117,Medium
-JKT,Jakarta,Indonesia,-6.2088,106.8456,Dengue,27.88,26.6,28.9,83.52,194.2,0.8345,1.642,0.833,High
-MNL,Manila,Philippines,14.5995,120.9842,Dengue,28.75,25.5,30.4,67.76,80.1,0.6709,0.501,0.6693,High
-DAC,Dhaka,Bangladesh,23.8103,90.4125,Dengue,22.47,20.6,25.2,71.62,7.2,0.6001,0.0,0.5909,Medium
-CMB,Colombo,Sri Lanka,6.9271,79.8612,Dengue,27.01,25.7,29.6,82.1,127.4,0.8197,0.974,0.827,High
-SGN,Ho Chi Minh City,Vietnam,10.8231,106.6297,Dengue,28.72,27.3,29.5,77.24,44.3,0.765,0.143,0.7779,High
-SIN,Singapore,Singapore,1.3521,103.8198,Dengue,26.61,25.6,28.1,90.33,199.2,0.8988,1.692,0.87,High
-RGN,Yangon,Myanmar,16.8661,96.1951,Malaria/Dengue,26.85,24.7,28.4,70.24,1.7,0.7005,0.0,0.7138,High
-LOS,Lagos,Nigeria,6.5244,3.3792,Malaria,28.53,27.8,29.1,83.81,56.3,0.8324,0.263,0.8303,High
-FIH,Kinshasa,DR Congo,-4.4419,15.2663,Malaria,25.44,23.7,27.2,85.86,171.8,0.8352,1.418,0.838,High
-NBO,Nairobi,Kenya,-1.2921,36.8219,Malaria,20.3,18.7,21.9,75.14,65.8,0.5021,0.358,0.5023,Medium
-ACC,Accra,Ghana,5.6037,-0.187,Malaria,28.71,27.8,29.6,77.29,35.1,0.7656,0.051,0.7791,High
-EBB,Kampala,Uganda,0.3476,32.5825,Malaria,22.58,21.7,23.5,81.95,64.5,0.6924,0.345,0.7171,High
-DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,28.85,27.5,29.8,74.52,38.4,0.7366,0.084,0.7484,High
-MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,26.31,22.7,30.1,71.29,22.9,0.7064,0.0,0.7221,High
-ABJ,Abidjan,Cote d'Ivoire,5.36,-4.0083,Malaria,27.34,26.3,27.8,83.0,42.0,0.8299,0.12,0.8292,High
-DKR,Dakar,Senegal,14.7167,-17.4677,Malaria,26.45,23.8,30.0,59.9,10.8,0.5948,0.0,0.5771,Medium
-ADD,Addis Ababa,Ethiopia,9.03,38.74,Malaria,16.52,15.4,18.0,51.86,1.1,0.1184,0.0,0.095,Low
-MAO,Manaus,Brazil,-3.119,-60.0217,Dengue/Malaria,28.21,26.1,32.0,82.33,241.7,0.8207,2.117,0.8277,High
-GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,24.99,20.8,29.0,85.0,172.6,0.8157,1.426,0.8292,High
-GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.24,25.5,28.5,85.95,423.2,0.8592,3.932,0.8488,High
-SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,27.41,26.0,28.5,77.14,52.2,0.7714,0.222,0.7873,High
-TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.59,19.2,23.1,83.38,25.5,0.6474,0.0,0.658,High
-CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,29.39,27.7,30.5,77.05,27.6,0.7529,0.0,0.764,High
-VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,23.82,20.7,26.0,77.86,16.1,0.7112,0.0,0.7363,High
-PTY,Panama City,Panama,8.9824,-79.5199,Dengue,27.71,26.0,29.1,83.48,81.7,0.8345,0.517,0.8342,High
-SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,25.53,24.5,26.6,82.9,67.1,0.8084,0.371,0.819,High
-HAV,Havana,Cuba,23.1136,-82.3666,Dengue,24.85,22.6,26.6,81.81,105.0,0.7813,0.75,0.8028,High
-MIA,Miami,United States,25.7617,-80.1918,Low Baseline,23.77,18.7,26.5,80.24,126.0,0.731,0.96,0.7572,High
-ROM,Rome,Italy,41.9028,12.4964,Low Baseline,8.7,3.5,15.6,77.81,35.6,0.0,0.056,0.006,Low
-TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,10.77,8.0,14.0,72.52,45.55,0.0,0.1555,0.0083,Low
-SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.97,18.5,31.1,68.1,30.6,0.5916,0.006,0.5891,Medium
-CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,16.95,12.5,21.8,66.14,0.7,0.1901,0.0,0.1861,Low
+DEL,New Delhi,India,28.6139,77.209,Dengue/Chikungunya,18.24,16.9,20.2,69.62,1.1,0.314,0.0,0.3102,Low
+BOM,Mumbai,India,19.076,72.8777,Dengue/Malaria,27.62,26.1,28.8,53.86,0.0,0.5385,0.0,0.5259,Medium
+CCU,Kolkata,India,22.5726,88.3639,Dengue/Malaria,22.73,20.8,25.6,72.71,5.0,0.6214,0.0,0.6215,Medium
+MAA,Chennai,India,13.0827,80.2707,Dengue/Chikungunya,26.64,25.3,28.4,75.62,60.4,0.7526,0.304,0.7724,High
+BLR,Bengaluru,India,12.9716,77.5946,Dengue,22.69,21.2,24.8,64.71,22.9,0.5511,0.0,0.54,Medium
+HYD,Hyderabad,India,17.385,78.4867,Dengue/Malaria,24.62,21.1,26.4,60.62,6.2,0.5741,0.0,0.5595,Medium
+AMD,Ahmedabad,India,23.0225,72.5714,Dengue/Malaria,25.38,24.1,26.2,42.43,0.0,0.412,0.0,0.4205,Medium
+PNQ,Pune,India,18.5204,73.8567,Dengue/Zika,25.05,22.5,26.2,49.67,0.0,0.4775,0.0,0.4842,Medium
+JAI,Jaipur,India,26.9124,75.7873,Dengue/Malaria,19.73,18.0,22.0,56.0,0.0,0.3435,0.0,0.3469,Low
+LKO,Lucknow,India,26.8467,80.9462,Dengue/JE,19.26,18.3,21.5,67.57,0.0,0.3822,0.0,0.3848,Medium
+PAT,Patna,India,25.5941,85.1376,Dengue/Kala-azar,19.6,18.1,22.5,73.71,1.6,0.4424,0.0,0.4532,Medium
+GAU,Guwahati,India,26.1445,91.7362,Malaria/JE,19.75,17.5,22.2,82.52,39.5,0.5082,0.095,0.51,Medium
+TRV,Thiruvananthapuram,India,8.5241,76.9366,Dengue/Chikungunya,27.64,25.8,28.6,76.52,61.6,0.7651,0.316,0.7806,High
+BBI,Bhubaneswar,India,20.2961,85.8245,Malaria/Dengue,23.64,21.9,26.0,76.67,3.2,0.6937,0.0,0.7172,High
+BKK,Bangkok,Thailand,13.7563,100.5018,Dengue,29.82,27.4,31.5,64.86,20.0,0.6262,0.0,0.6085,Medium
+JKT,Jakarta,Indonesia,-6.2088,106.8456,Dengue,27.88,26.6,28.9,83.86,183.6,0.8378,1.536,0.835,High
+MNL,Manila,Philippines,14.5995,120.9842,Dengue,28.8,25.5,30.4,68.0,79.1,0.6727,0.491,0.6713,High
+DAC,Dhaka,Bangladesh,23.8103,90.4125,Dengue,22.47,20.6,25.2,71.24,7.2,0.5969,0.0,0.5862,Medium
+CMB,Colombo,Sri Lanka,6.9271,79.8612,Dengue,27.05,25.7,29.6,82.05,124.8,0.8194,0.948,0.8268,High
+SGN,Ho Chi Minh City,Vietnam,10.8231,106.6297,Dengue,28.7,27.4,29.5,77.24,49.5,0.7652,0.195,0.7783,High
+SIN,Singapore,Singapore,1.3521,103.8198,Dengue,26.6,25.8,28.1,90.33,208.2,0.8986,1.782,0.8697,High
+RGN,Yangon,Myanmar,16.8661,96.1951,Malaria/Dengue,26.82,24.8,28.4,70.62,1.7,0.7041,0.0,0.7183,High
+LOS,Lagos,Nigeria,6.5244,3.3792,Malaria,28.38,27.4,29.1,84.48,67.9,0.8406,0.379,0.8359,High
+FIH,Kinshasa,DR Congo,-4.4419,15.2663,Malaria,25.4,23.7,27.2,85.86,160.7,0.8343,1.307,0.8376,High
+NBO,Nairobi,Kenya,-1.2921,36.8219,Malaria,20.17,18.7,21.9,76.05,70.1,0.4991,0.401,0.4998,Medium
+ACC,Accra,Ghana,5.6037,-0.187,Malaria,28.71,27.6,29.6,77.19,34.3,0.7646,0.043,0.7779,High
+EBB,Kampala,Uganda,0.3476,32.5825,Malaria,22.53,21.2,23.5,82.1,69.4,0.6913,0.394,0.7153,High
+DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,28.76,27.2,29.8,75.14,50.3,0.7438,0.203,0.7561,High
+MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,26.35,22.6,30.1,71.0,21.4,0.704,0.0,0.7189,High
+ABJ,Abidjan,Cote d'Ivoire,5.36,-4.0083,Malaria,27.31,26.6,27.8,83.29,48.5,0.8327,0.185,0.8306,High
+DKR,Dakar,Senegal,14.7167,-17.4677,Malaria,26.47,23.8,30.0,59.81,8.8,0.594,0.0,0.5765,Medium
+ADD,Addis Ababa,Ethiopia,9.03,38.74,Malaria,16.52,14.9,18.0,52.29,1.1,0.1194,0.0,0.0951,Low
+MAO,Manaus,Brazil,-3.119,-60.0217,Dengue/Malaria,28.18,26.1,32.0,82.62,243.1,0.8237,2.131,0.83,High
+GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,24.93,20.7,28.1,85.48,175.4,0.8186,1.454,0.8307,High
+GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.29,25.3,28.5,85.62,428.6,0.8559,3.986,0.8471,High
+SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,27.48,26.0,28.5,76.95,45.6,0.7695,0.156,0.7853,High
+TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.73,19.2,23.1,83.29,27.3,0.6556,0.0,0.6687,High
+CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,29.51,28.0,30.5,76.52,26.7,0.7455,0.0,0.7562,High
+VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,23.8,20.7,26.0,78.29,31.0,0.7143,0.01,0.74,High
+PTY,Panama City,Panama,8.9824,-79.5199,Dengue,27.7,25.8,29.1,83.81,86.9,0.8379,0.569,0.8365,High
+SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,25.56,24.3,26.6,82.67,65.2,0.8068,0.352,0.8181,High
+HAV,Havana,Cuba,23.1136,-82.3666,Dengue,24.9,22.6,26.6,81.9,104.9,0.7837,0.749,0.8044,High
+MIA,Miami,United States,25.7617,-80.1918,Low Baseline,23.72,18.7,26.6,79.48,118.9,0.7222,0.889,0.7474,High
+ROM,Rome,Italy,41.9028,12.4964,Low Baseline,8.95,3.5,15.6,77.81,38.76,0.0,0.0876,0.0062,Low
+TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,10.69,7.7,14.0,73.19,62.9,0.0,0.329,0.0081,Low
+SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.96,18.5,31.1,68.24,31.1,0.5924,0.011,0.5897,Medium
+CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,16.9,12.6,21.8,66.05,0.8,0.1851,0.0,0.1819,Low
