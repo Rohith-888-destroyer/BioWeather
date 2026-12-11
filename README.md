@@ -16,48 +16,45 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-10 20:30:37 UTC`  
+**Last Updated:** `2026-12-11 10:47:55 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `28` | `59.6%` |
-| 🟠 **Medium Risk** | `12` | `25.5%` |
-| 🟢 **Low Risk** | `7` | `14.9%` |
+| 🔴 **High Risk** | `25` | `53.2%` |
+| 🟠 **Medium Risk** | `11` | `23.4%` |
+| 🟢 **Low Risk** | `11` | `23.4%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 26.82°C | 89.14% | `0.87` |
-| **Manaus** | Brazil | Dengue/Malaria | 27.65°C | 84.95% | `0.85` |
-| **Guayaquil** | Ecuador | Dengue | 27.28°C | 85.62% | `0.85` |
-| **Kinshasa** | DR Congo | Malaria | 25.21°C | 87.52% | `0.84` |
-| **Colombo** | Sri Lanka | Dengue | 26.54°C | 85.38% | `0.84` |
-| **Jakarta** | Indonesia | Dengue | 27.81°C | 84.38% | `0.84` |
-| **Rio de Janeiro** | Brazil | Dengue | 24.78°C | 86.76% | `0.84` |
-| **Panama City** | Panama | Dengue | 27.8°C | 83.33% | `0.83` |
+| **Singapore** | Singapore | Dengue | 26.72°C | 89.62% | `0.87` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.55°C | 85.48% | `0.85` |
+| **Guayaquil** | Ecuador | Dengue | 27.35°C | 85.52% | `0.85` |
+| **Kinshasa** | DR Congo | Malaria | 25.1°C | 87.81% | `0.84` |
+| **Colombo** | Sri Lanka | Dengue | 26.56°C | 84.86% | `0.84` |
+| **Jakarta** | Indonesia | Dengue | 27.76°C | 84.67% | `0.84` |
+| **Rio de Janeiro** | Brazil | Dengue | 24.85°C | 85.95% | `0.83` |
+| **Panama City** | Panama | Dengue | 27.8°C | 82.9% | `0.83` |
 | **Abidjan** | Cote d'Ivoire | Malaria | 27.45°C | 82.48% | `0.83` |
-| **Santo Domingo** | Dominican Republic | Dengue | 25.36°C | 82.9% | `0.82` |
-| **Lagos** | Nigeria | Malaria | 28.55°C | 81.57% | `0.82` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.67°C | 76.24% | `0.78` |
-| **Havana** | Cuba | Dengue | 24.71°C | 78.71% | `0.77` |
-| **San Juan** | Puerto Rico | Dengue | 27.56°C | 75.33% | `0.77` |
-| **Dar es Salaam** | Tanzania | Malaria | 28.86°C | 75.9% | `0.76` |
-| **Accra** | Ghana | Malaria | 28.83°C | 75.24% | `0.76` |
-| **Chennai** | India | Dengue/Chikungunya | 26.59°C | 74.0% | `0.76` |
-| **Ho Chi Minh City** | Vietnam | Dengue | 28.98°C | 75.1% | `0.75` |
-| **Cartagena** | Colombia | Dengue | 29.48°C | 75.05% | `0.74` |
-| **Maputo** | Mozambique | Malaria | 25.84°C | 71.9% | `0.72` |
-| **Kampala** | Uganda | Malaria | 22.55°C | 81.81% | `0.71` |
-| **Veracruz** | Mexico | Dengue | 23.44°C | 77.1% | `0.71` |
-| **Miami** | United States | Low Baseline | 22.98°C | 78.29% | `0.69` |
-| **Yangon** | Myanmar | Malaria/Dengue | 26.5°C | 67.57% | `0.68` |
-| **Manila** | Philippines | Dengue | 28.67°C | 67.67% | `0.67` |
-| **Bhubaneswar** | India | Malaria/Dengue | 23.2°C | 74.29% | `0.67` |
-| **Bangkok** | Thailand | Dengue | 29.58°C | 68.62% | `0.66` |
-| **Tegucigalpa** | Honduras | Dengue | 21.45°C | 84.29% | `0.66` |
+| **Lagos** | Nigeria | Malaria | 28.48°C | 81.86% | `0.82` |
+| **Santo Domingo** | Dominican Republic | Dengue | 25.4°C | 82.14% | `0.81` |
+| **Havana** | Cuba | Dengue | 24.58°C | 78.86% | `0.77` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.73°C | 75.14% | `0.77` |
+| **San Juan** | Puerto Rico | Dengue | 27.51°C | 74.86% | `0.76` |
+| **Accra** | Ghana | Malaria | 28.73°C | 75.71% | `0.76` |
+| **Chennai** | India | Dengue/Chikungunya | 26.6°C | 73.05% | `0.75` |
+| **Ho Chi Minh City** | Vietnam | Dengue | 29.12°C | 74.05% | `0.74` |
+| **Cartagena** | Colombia | Dengue | 29.51°C | 74.38% | `0.73` |
+| **Veracruz** | Mexico | Dengue | 23.45°C | 77.86% | `0.72` |
+| **Miami** | United States | Low Baseline | 23.09°C | 77.14% | `0.69` |
+| **Manila** | Philippines | Dengue | 28.63°C | 68.33% | `0.68` |
+| **Yangon** | Myanmar | Malaria/Dengue | 26.29°C | 67.33% | `0.68` |
+| **Bhubaneswar** | India | Malaria/Dengue | 23.16°C | 74.67% | `0.67` |
+| **Tegucigalpa** | Honduras | Dengue | 21.5°C | 84.52% | `0.66` |
+| **Bangkok** | Thailand | Dengue | 29.72°C | 68.48% | `0.66` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
