@@ -16,7 +16,7 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-12 19:12:30 UTC`  
+**Last Updated:** `2026-12-13 08:22:40 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
@@ -30,31 +30,31 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 26.93°C | 88.86% | `0.86` |
-| **Manaus** | Brazil | Dengue/Malaria | 27.56°C | 85.57% | `0.85` |
-| **Guayaquil** | Ecuador | Dengue | 27.34°C | 85.71% | `0.85` |
-| **Jakarta** | Indonesia | Dengue | 27.77°C | 84.67% | `0.84` |
-| **Kinshasa** | DR Congo | Malaria | 25.12°C | 87.19% | `0.84` |
-| **Rio de Janeiro** | Brazil | Dengue | 24.81°C | 86.43% | `0.84` |
-| **Abidjan** | Cote d'Ivoire | Malaria | 27.44°C | 82.57% | `0.83` |
-| **Panama City** | Panama | Dengue | 27.91°C | 82.33% | `0.83` |
-| **Lagos** | Nigeria | Malaria | 28.47°C | 81.57% | `0.82` |
-| **Santo Domingo** | Dominican Republic | Dengue | 25.3°C | 81.43% | `0.81` |
-| **Dar es Salaam** | Tanzania | Malaria | 28.66°C | 77.48% | `0.78` |
-| **Havana** | Cuba | Dengue | 24.65°C | 79.33% | `0.78` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.7°C | 74.67% | `0.76` |
-| **Accra** | Ghana | Malaria | 28.79°C | 75.48% | `0.76` |
-| **San Juan** | Puerto Rico | Dengue | 27.49°C | 74.0% | `0.76` |
-| **Cartagena** | Colombia | Dengue | 29.43°C | 74.43% | `0.74` |
-| **Chennai** | India | Dengue/Chikungunya | 26.72°C | 72.05% | `0.73` |
-| **Veracruz** | Mexico | Dengue | 23.52°C | 78.57% | `0.73` |
-| **Kampala** | Uganda | Malaria | 22.46°C | 82.43% | `0.71` |
-| **Miami** | United States | Low Baseline | 23.38°C | 77.43% | `0.71` |
-| **Maputo** | Mozambique | Malaria | 25.78°C | 69.86% | `0.70` |
-| **Bhubaneswar** | India | Malaria/Dengue | 23.25°C | 74.52% | `0.67` |
-| **Manila** | Philippines | Dengue | 28.71°C | 67.86% | `0.67` |
-| **Tegucigalpa** | Honduras | Dengue | 21.65°C | 83.9% | `0.67` |
-| **Yangon** | Myanmar | Malaria/Dengue | 26.32°C | 65.76% | `0.66` |
+| **Singapore** | Singapore | Dengue | 27.0°C | 88.33% | `0.86` |
+| **Guayaquil** | Ecuador | Dengue | 27.3°C | 86.0% | `0.85` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.66°C | 85.24% | `0.85` |
+| **Kinshasa** | DR Congo | Malaria | 25.15°C | 87.62% | `0.84` |
+| **Jakarta** | Indonesia | Dengue | 27.75°C | 84.81% | `0.84` |
+| **Rio de Janeiro** | Brazil | Dengue | 24.95°C | 86.9% | `0.84` |
+| **Colombo** | Sri Lanka | Dengue | 26.52°C | 84.71% | `0.84` |
+| **Abidjan** | Cote d'Ivoire | Malaria | 27.5°C | 82.29% | `0.82` |
+| **Lagos** | Nigeria | Malaria | 28.47°C | 80.67% | `0.81` |
+| **Dar es Salaam** | Tanzania | Malaria | 28.65°C | 77.71% | `0.78` |
+| **Havana** | Cuba | Dengue | 24.75°C | 79.71% | `0.78` |
+| **San Juan** | Puerto Rico | Dengue | 27.3°C | 75.19% | `0.77` |
+| **Accra** | Ghana | Malaria | 28.78°C | 75.48% | `0.76` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.8°C | 73.57% | `0.75` |
+| **Cartagena** | Colombia | Dengue | 29.32°C | 74.62% | `0.74` |
+| **Chennai** | India | Dengue/Chikungunya | 26.66°C | 72.48% | `0.74` |
+| **Miami** | United States | Low Baseline | 23.63°C | 77.76% | `0.72` |
+| **Kampala** | Uganda | Malaria | 22.49°C | 81.9% | `0.71` |
+| **Ho Chi Minh City** | Vietnam | Dengue | 29.52°C | 70.76% | `0.69` |
+| **Maputo** | Mozambique | Malaria | 25.93°C | 69.05% | `0.69` |
+| **Bhubaneswar** | India | Malaria/Dengue | 23.07°C | 75.0% | `0.67` |
+| **Tegucigalpa** | Honduras | Dengue | 21.62°C | 84.0% | `0.67` |
+| **Manila** | Philippines | Dengue | 28.72°C | 67.43% | `0.67` |
+| **Bangkok** | Thailand | Dengue | 29.9°C | 68.71% | `0.66` |
+| **Yangon** | Myanmar | Malaria/Dengue | 26.31°C | 65.43% | `0.65` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
