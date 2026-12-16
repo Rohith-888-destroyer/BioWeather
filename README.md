@@ -16,44 +16,43 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-16 06:17:47 UTC`  
+**Last Updated:** `2026-12-16 17:45:55 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `24` | `51.1%` |
-| 🟠 **Medium Risk** | `12` | `25.5%` |
+| 🔴 **High Risk** | `23` | `48.9%` |
+| 🟠 **Medium Risk** | `13` | `27.7%` |
 | 🟢 **Low Risk** | `11` | `23.4%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 27.01°C | 88.71% | `0.86` |
-| **Guayaquil** | Ecuador | Dengue | 27.3°C | 86.38% | `0.85` |
-| **Kinshasa** | DR Congo | Malaria | 25.11°C | 87.86% | `0.84` |
-| **Colombo** | Sri Lanka | Dengue | 26.33°C | 85.57% | `0.84` |
-| **Jakarta** | Indonesia | Dengue | 27.83°C | 84.57% | `0.84` |
-| **Abidjan** | Cote d'Ivoire | Malaria | 27.61°C | 81.38% | `0.82` |
-| **Panama City** | Panama | Dengue | 27.74°C | 80.76% | `0.82` |
-| **Lagos** | Nigeria | Malaria | 28.57°C | 80.62% | `0.81` |
-| **Dar es Salaam** | Tanzania | Malaria | 28.31°C | 79.48% | `0.80` |
-| **Santo Domingo** | Dominican Republic | Dengue | 24.94°C | 80.81% | `0.80` |
-| **Havana** | Cuba | Dengue | 24.55°C | 79.57% | `0.78` |
-| **San Juan** | Puerto Rico | Dengue | 26.99°C | 75.95% | `0.78` |
-| **Accra** | Ghana | Malaria | 28.89°C | 74.95% | `0.75` |
-| **Veracruz** | Mexico | Dengue | 23.63°C | 79.9% | `0.75` |
-| **Cartagena** | Colombia | Dengue | 29.13°C | 74.38% | `0.74` |
-| **Chennai** | India | Dengue/Chikungunya | 26.71°C | 71.81% | `0.73` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.0°C | 70.57% | `0.71` |
-| **Maputo** | Mozambique | Malaria | 26.23°C | 70.52% | `0.71` |
-| **Kampala** | Uganda | Malaria | 22.32°C | 83.0% | `0.71` |
-| **Miami** | United States | Low Baseline | 23.3°C | 77.71% | `0.71` |
-| **Bangkok** | Thailand | Dengue | 29.51°C | 69.62% | `0.67` |
-| **Tegucigalpa** | Honduras | Dengue | 21.75°C | 83.1% | `0.67` |
-| **Manila** | Philippines | Dengue | 28.64°C | 67.48% | `0.67` |
-| **Ho Chi Minh City** | Vietnam | Dengue | 29.7°C | 68.0% | `0.65` |
+| **Singapore** | Singapore | Dengue | 26.9°C | 88.43% | `0.86` |
+| **Jakarta** | Indonesia | Dengue | 27.7°C | 85.24% | `0.84` |
+| **Colombo** | Sri Lanka | Dengue | 26.39°C | 84.95% | `0.84` |
+| **Kinshasa** | DR Congo | Malaria | 24.7°C | 87.52% | `0.84` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.76°C | 83.57% | `0.84` |
+| **Abidjan** | Cote d'Ivoire | Malaria | 27.54°C | 81.76% | `0.82` |
+| **Panama City** | Panama | Dengue | 27.77°C | 80.38% | `0.81` |
+| **Lagos** | Nigeria | Malaria | 28.52°C | 80.19% | `0.81` |
+| **Dar es Salaam** | Tanzania | Malaria | 28.14°C | 79.48% | `0.80` |
+| **Santo Domingo** | Dominican Republic | Dengue | 24.96°C | 81.62% | `0.80` |
+| **Havana** | Cuba | Dengue | 24.69°C | 79.29% | `0.78` |
+| **Veracruz** | Mexico | Dengue | 23.7°C | 79.86% | `0.75` |
+| **Accra** | Ghana | Malaria | 28.78°C | 74.48% | `0.75` |
+| **Cartagena** | Colombia | Dengue | 29.2°C | 74.14% | `0.74` |
+| **Chennai** | India | Dengue/Chikungunya | 26.66°C | 72.14% | `0.74` |
+| **Maputo** | Mozambique | Malaria | 26.15°C | 71.1% | `0.72` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.13°C | 70.71% | `0.72` |
+| **Miami** | United States | Low Baseline | 23.28°C | 78.43% | `0.71` |
+| **Kampala** | Uganda | Malaria | 22.36°C | 82.9% | `0.71` |
+| **Tegucigalpa** | Honduras | Dengue | 21.64°C | 84.38% | `0.67` |
+| **Bangkok** | Thailand | Dengue | 29.68°C | 69.0% | `0.66` |
+| **Manila** | Philippines | Dengue | 28.8°C | 66.71% | `0.66` |
+| **Ho Chi Minh City** | Vietnam | Dengue | 29.7°C | 67.86% | `0.65` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
