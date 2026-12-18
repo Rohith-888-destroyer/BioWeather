@@ -25,24 +25,24 @@ LOS,Lagos,Nigeria,6.5244,3.3792,Malaria,28.66,27.5,29.0,80.14,26.3,0.7946,0.0
 FIH,Kinshasa,DR Congo,-4.4419,15.2663,Malaria,24.86,23.3,26.6,87.05,208.0,0.8317,1.78
 NBO,Nairobi,Kenya,-1.2921,36.8219,Malaria,19.96,17.9,21.1,74.43,72.4,0.4733,0.424
 ACC,Accra,Ghana,5.6037,-0.187,Malaria,28.88,28.1,29.4,74.67,19.8,0.7376,0.0
-EBB,Kampala,Uganda,0.3476,32.5825,Malaria,22.22,21.6,23.1,83.05,84.6,0.6825,0.546
-DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,27.95,25.0,29.7,80.19,170.0,0.8009,1.4
-MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,25.6,21.9,28.8,71.81,37.6,0.7016,0.076
+EBB,Kampala,Uganda,0.3476,32.5825,Malaria,-180.58,-999.0,24.63,-141.97,-2951.5,0.0,0.0
+DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,-176.8,-999.0,29.35,-138.93,-2920.84,0.0,0.0
+MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,-178.98,-999.0,29.89,-147.86,-2977.73,0.0,0.0
 ABJ,Abidjan,Cote d'Ivoire,5.36,-4.0083,Malaria,27.68,27.0,28.1,81.48,47.2,0.8146,0.172
 DKR,Dakar,Senegal,14.7167,-17.4677,Malaria,24.19,21.8,26.2,53.9,6.4,0.5012,0.0
 ADD,Addis Ababa,Ethiopia,9.03,38.74,Malaria,16.3,14.9,18.7,50.38,0.4,0.0997,0.0
 MAO,Manaus,Brazil,-3.119,-60.0217,Dengue/Malaria,27.67,25.8,29.3,84.19,177.2,0.8417,1.472
 GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,26.05,21.3,30.8,85.52,73.4,0.8438,0.434
-GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,-178.1,-999.0,28.21,-128.77,-2810.13,0.0,0.0
-SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,-178.03,-999.0,27.45,-141.71,-2977.39,0.0,0.0
-TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,-181.97,-999.0,24.09,-134.64,-2988.12,0.0,0.0
+GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.37,25.9,29.1,86.62,503.4,0.8661,4.734
+SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,26.96,24.7,28.0,76.19,31.0,0.7605,0.01
+TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.8,20.3,23.6,82.48,31.1,0.6533,0.011
 CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,29.13,27.4,29.9,74.9,15.0,0.7363,0.0
 VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,23.77,20.5,26.1,80.05,5.6,0.7291,0.0
 PTY,Panama City,Panama,8.9824,-79.5199,Dengue,27.83,26.3,29.0,79.67,61.9,0.7961,0.319
 SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,24.83,23.1,25.9,82.1,34.3,0.7836,0.043
 HAV,Havana,Cuba,23.1136,-82.3666,Dengue,24.83,21.7,26.8,79.52,54.8,0.759,0.248
-MIA,Miami,United States,25.7617,-80.1918,Low Baseline,22.99,17.0,26.1,79.86,100.9,0.6944,0.709
-ROM,Rome,Italy,41.9028,12.4964,Low Baseline,8.35,3.3,14.8,80.67,118.8,0.0,0.888
-TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,7.95,2.5,14.0,80.67,113.6,0.0,0.836
+MIA,Miami,United States,25.7617,-80.1918,Low Baseline,22.91,15.3,26.1,80.19,92.1,0.6938,0.621
+ROM,Rome,Italy,41.9028,12.4964,Low Baseline,8.35,3.3,14.9,80.43,90.2,0.0,0.602
+TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,7.93,2.5,14.0,80.76,117.6,0.0,0.876
 SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.93,18.0,27.2,71.14,16.5,0.6163,0.0
-CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.82,12.8,19.4,55.62,0.8,0.0,0.0
+CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.81,12.8,19.4,56.14,0.8,0.0,0.0
