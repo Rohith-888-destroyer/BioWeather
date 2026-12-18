@@ -16,42 +16,45 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-18 07:38:25 UTC`  
+**Last Updated:** `2026-12-18 14:35:54 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `22` | `46.8%` |
-| 🟠 **Medium Risk** | `14` | `29.8%` |
-| 🟢 **Low Risk** | `11` | `23.4%` |
+| 🔴 **High Risk** | `25` | `53.2%` |
+| 🟠 **Medium Risk** | `12` | `25.5%` |
+| 🟢 **Low Risk** | `10` | `21.3%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 26.7°C | 89.38% | `0.87` |
-| **Guayaquil** | Ecuador | Dengue | 27.34°C | 86.76% | `0.85` |
-| **Colombo** | Sri Lanka | Dengue | 26.16°C | 86.19% | `0.85` |
-| **Jakarta** | Indonesia | Dengue | 27.71°C | 84.81% | `0.84` |
-| **Kinshasa** | DR Congo | Malaria | 24.84°C | 87.33% | `0.84` |
-| **Abidjan** | Cote d'Ivoire | Malaria | 27.7°C | 81.33% | `0.82` |
-| **Dar es Salaam** | Tanzania | Malaria | 27.93°C | 80.24% | `0.81` |
-| **Panama City** | Panama | Dengue | 27.85°C | 79.67% | `0.81` |
-| **Santo Domingo** | Dominican Republic | Dengue | 24.87°C | 82.24% | `0.81` |
-| **Lagos** | Nigeria | Malaria | 28.63°C | 80.14% | `0.80` |
-| **Havana** | Cuba | Dengue | 24.79°C | 79.76% | `0.78` |
-| **San Juan** | Puerto Rico | Dengue | 26.87°C | 76.52% | `0.78` |
-| **Veracruz** | Mexico | Dengue | 23.76°C | 79.71% | `0.75` |
-| **Accra** | Ghana | Malaria | 28.85°C | 74.67% | `0.75` |
-| **Cartagena** | Colombia | Dengue | 29.15°C | 74.81% | `0.75` |
-| **Maputo** | Mozambique | Malaria | 25.62°C | 72.14% | `0.72` |
-| **Bangkok** | Thailand | Dengue | 28.91°C | 72.43% | `0.72` |
-| **Chennai** | India | Dengue/Chikungunya | 26.66°C | 70.71% | `0.72` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.09°C | 70.86% | `0.72` |
-| **Miami** | United States | Low Baseline | 23.16°C | 78.9% | `0.71` |
-| **Kampala** | Uganda | Malaria | 22.27°C | 82.81% | `0.71` |
-| **Tegucigalpa** | Honduras | Dengue | 21.8°C | 82.24% | `0.66` |
+| **Singapore** | Singapore | Dengue | 26.76°C | 89.24% | `0.87` |
+| **Guayaquil** | Ecuador | Dengue | 27.32°C | 86.81% | `0.85` |
+| **Rio de Janeiro** | Brazil | Dengue | 25.96°C | 85.48% | `0.84` |
+| **Jakarta** | Indonesia | Dengue | 27.73°C | 84.76% | `0.84` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.64°C | 84.24% | `0.84` |
+| **Kinshasa** | DR Congo | Malaria | 24.92°C | 86.67% | `0.84` |
+| **Colombo** | Sri Lanka | Dengue | 26.38°C | 84.33% | `0.84` |
+| **Abidjan** | Cote d'Ivoire | Malaria | 27.69°C | 81.19% | `0.82` |
+| **Dar es Salaam** | Tanzania | Malaria | 27.95°C | 80.29% | `0.81` |
+| **Panama City** | Panama | Dengue | 27.83°C | 79.52% | `0.81` |
+| **Lagos** | Nigeria | Malaria | 28.63°C | 80.05% | `0.80` |
+| **Santo Domingo** | Dominican Republic | Dengue | 24.84°C | 81.9% | `0.80` |
+| **Havana** | Cuba | Dengue | 24.79°C | 79.43% | `0.78` |
+| **San Juan** | Puerto Rico | Dengue | 26.84°C | 76.62% | `0.78` |
+| **Veracruz** | Mexico | Dengue | 23.77°C | 79.81% | `0.75` |
+| **Accra** | Ghana | Malaria | 28.86°C | 74.71% | `0.75` |
+| **Cartagena** | Colombia | Dengue | 29.12°C | 74.76% | `0.75` |
+| **Maputo** | Mozambique | Malaria | 25.51°C | 72.57% | `0.73` |
+| **Chennai** | India | Dengue/Chikungunya | 26.63°C | 71.05% | `0.72` |
+| **Miami** | United States | Low Baseline | 23.0°C | 80.05% | `0.72` |
+| **Bangkok** | Thailand | Dengue | 28.9°C | 72.05% | `0.72` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.16°C | 70.38% | `0.71` |
+| **Kampala** | Uganda | Malaria | 22.19°C | 83.05% | `0.70` |
+| **Tegucigalpa** | Honduras | Dengue | 21.79°C | 82.38% | `0.67` |
+| **Manila** | Philippines | Dengue | 28.74°C | 66.9% | `0.66` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
