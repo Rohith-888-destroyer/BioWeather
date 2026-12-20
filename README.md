@@ -16,42 +16,45 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-20 01:38:23 UTC`  
+**Last Updated:** `2026-12-20 07:29:43 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `22` | `46.8%` |
-| 🟠 **Medium Risk** | `13` | `27.7%` |
-| 🟢 **Low Risk** | `12` | `25.5%` |
+| 🔴 **High Risk** | `25` | `53.2%` |
+| 🟠 **Medium Risk** | `11` | `23.4%` |
+| 🟢 **Low Risk** | `11` | `23.4%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 26.81°C | 89.14% | `0.87` |
-| **Guayaquil** | Ecuador | Dengue | 27.47°C | 86.19% | `0.85` |
-| **Colombo** | Sri Lanka | Dengue | 26.14°C | 86.05% | `0.85` |
-| **Jakarta** | Indonesia | Dengue | 27.62°C | 84.76% | `0.84` |
-| **Kinshasa** | DR Congo | Malaria | 24.87°C | 87.05% | `0.84` |
-| **Rio de Janeiro** | Brazil | Dengue | 26.87°C | 83.71% | `0.84` |
-| **Manaus** | Brazil | Dengue/Malaria | 27.9°C | 83.62% | `0.84` |
-| **Dar es Salaam** | Tanzania | Malaria | 27.69°C | 81.48% | `0.82` |
-| **Abidjan** | Cote d'Ivoire | Malaria | 27.69°C | 81.24% | `0.82` |
-| **Santo Domingo** | Dominican Republic | Dengue | 24.68°C | 82.76% | `0.81` |
-| **Lagos** | Nigeria | Malaria | 28.67°C | 79.24% | `0.80` |
-| **San Juan** | Puerto Rico | Dengue | 26.83°C | 76.43% | `0.78` |
-| **Havana** | Cuba | Dengue | 24.62°C | 79.38% | `0.78` |
-| **Accra** | Ghana | Malaria | 28.87°C | 74.62% | `0.75` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.06°C | 71.05% | `0.72` |
-| **Maputo** | Mozambique | Malaria | 25.51°C | 71.57% | `0.72` |
+| **Singapore** | Singapore | Dengue | 26.74°C | 89.48% | `0.87` |
+| **Guayaquil** | Ecuador | Dengue | 27.51°C | 85.95% | `0.85` |
+| **Rio de Janeiro** | Brazil | Dengue | 26.82°C | 84.05% | `0.84` |
+| **Jakarta** | Indonesia | Dengue | 27.67°C | 84.48% | `0.84` |
+| **Colombo** | Sri Lanka | Dengue | 26.25°C | 84.95% | `0.84` |
+| **Kinshasa** | DR Congo | Malaria | 24.91°C | 86.9% | `0.84` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.82°C | 83.67% | `0.84` |
+| **Dar es Salaam** | Tanzania | Malaria | 27.73°C | 81.29% | `0.82` |
+| **Santo Domingo** | Dominican Republic | Dengue | 24.74°C | 82.67% | `0.81` |
+| **Panama City** | Panama | Dengue | 27.9°C | 78.95% | `0.80` |
+| **Lagos** | Nigeria | Malaria | 28.71°C | 79.24% | `0.80` |
+| **Havana** | Cuba | Dengue | 24.59°C | 79.33% | `0.78` |
+| **San Juan** | Puerto Rico | Dengue | 26.94°C | 75.81% | `0.78` |
+| **Accra** | Ghana | Malaria | 28.9°C | 74.86% | `0.75` |
+| **Cartagena** | Colombia | Dengue | 29.1°C | 75.1% | `0.75` |
+| **Veracruz** | Mexico | Dengue | 23.34°C | 78.67% | `0.72` |
+| **Maputo** | Mozambique | Malaria | 25.49°C | 71.62% | `0.72` |
+| **Chennai** | India | Dengue/Chikungunya | 26.61°C | 69.95% | `0.71` |
 | **Kampala** | Uganda | Malaria | 22.3°C | 82.95% | `0.71` |
-| **Chennai** | India | Dengue/Chikungunya | 26.68°C | 69.57% | `0.71` |
-| **Bangkok** | Thailand | Dengue | 29.07°C | 69.24% | `0.68` |
-| **Tegucigalpa** | Honduras | Dengue | 21.78°C | 82.71% | `0.67` |
-| **Ho Chi Minh City** | Vietnam | Dengue | 29.5°C | 68.38% | `0.66` |
-| **Miami** | United States | Low Baseline | 22.34°C | 79.05% | `0.66` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.98°C | 70.0% | `0.71` |
+| **Tegucigalpa** | Honduras | Dengue | 21.8°C | 82.86% | `0.67` |
+| **Bangkok** | Thailand | Dengue | 29.15°C | 68.29% | `0.67` |
+| **Ho Chi Minh City** | Vietnam | Dengue | 29.51°C | 68.52% | `0.66` |
+| **Manila** | Philippines | Dengue | 28.83°C | 67.19% | `0.66` |
+| **Miami** | United States | Low Baseline | 22.23°C | 79.38% | `0.66` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
