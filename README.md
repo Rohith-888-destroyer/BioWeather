@@ -16,44 +16,42 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-20 18:10:47 UTC`  
+**Last Updated:** `2026-12-20 22:05:45 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `24` | `51.1%` |
-| 🟠 **Medium Risk** | `14` | `29.8%` |
-| 🟢 **Low Risk** | `9` | `19.1%` |
+| 🔴 **High Risk** | `22` | `46.8%` |
+| 🟠 **Medium Risk** | `13` | `27.7%` |
+| 🟢 **Low Risk** | `12` | `25.5%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
 | Region | Country | Endemic Focus | 14-Day Temp | Humidity | Risk Score |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Singapore** | Singapore | Dengue | 26.75°C | 89.24% | `0.87` |
-| **Guayaquil** | Ecuador | Dengue | 27.44°C | 86.38% | `0.85` |
-| **Jakarta** | Indonesia | Dengue | 27.6°C | 85.19% | `0.84` |
-| **Kinshasa** | DR Congo | Malaria | 24.9°C | 87.33% | `0.84` |
-| **Colombo** | Sri Lanka | Dengue | 26.35°C | 84.33% | `0.84` |
-| **Rio de Janeiro** | Brazil | Dengue | 26.82°C | 83.43% | `0.83` |
-| **Manaus** | Brazil | Dengue/Malaria | 27.88°C | 83.48% | `0.83` |
-| **Dar es Salaam** | Tanzania | Malaria | 27.75°C | 81.19% | `0.82` |
-| **Abidjan** | Cote d'Ivoire | Malaria | 27.71°C | 81.48% | `0.82` |
-| **Santo Domingo** | Dominican Republic | Dengue | 24.73°C | 82.33% | `0.80` |
-| **Panama City** | Panama | Dengue | 27.94°C | 78.81% | `0.80` |
-| **Lagos** | Nigeria | Malaria | 28.66°C | 79.14% | `0.80` |
-| **San Juan** | Puerto Rico | Dengue | 26.92°C | 75.71% | `0.77` |
-| **Havana** | Cuba | Dengue | 24.44°C | 79.0% | `0.77` |
-| **Accra** | Ghana | Malaria | 28.88°C | 74.81% | `0.75` |
-| **Cartagena** | Colombia | Dengue | 29.08°C | 75.1% | `0.75` |
-| **Veracruz** | Mexico | Dengue | 23.26°C | 78.86% | `0.72` |
-| **Maputo** | Mozambique | Malaria | 25.27°C | 71.95% | `0.72` |
-| **Chennai** | India | Dengue/Chikungunya | 26.63°C | 70.24% | `0.71` |
-| **Kampala** | Uganda | Malaria | 22.39°C | 82.62% | `0.71` |
-| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.08°C | 69.95% | `0.71` |
-| **Tegucigalpa** | Honduras | Dengue | 21.8°C | 83.14% | `0.67` |
-| **Miami** | United States | Low Baseline | 22.19°C | 80.81% | `0.67` |
-| **Bangkok** | Thailand | Dengue | 29.34°C | 67.48% | `0.65` |
+| **Singapore** | Singapore | Dengue | 26.66°C | 89.76% | `0.87` |
+| **Guayaquil** | Ecuador | Dengue | 27.39°C | 86.67% | `0.85` |
+| **Jakarta** | Indonesia | Dengue | 27.57°C | 85.67% | `0.85` |
+| **Kinshasa** | DR Congo | Malaria | 24.98°C | 86.81% | `0.84` |
+| **Rio de Janeiro** | Brazil | Dengue | 26.83°C | 83.57% | `0.84` |
+| **Manaus** | Brazil | Dengue/Malaria | 27.85°C | 83.48% | `0.83` |
+| **Colombo** | Sri Lanka | Dengue | 26.44°C | 83.33% | `0.83` |
+| **Abidjan** | Cote d'Ivoire | Malaria | 27.73°C | 81.29% | `0.82` |
+| **Santo Domingo** | Dominican Republic | Dengue | 24.78°C | 82.19% | `0.80` |
+| **Panama City** | Panama | Dengue | 27.94°C | 78.76% | `0.80` |
+| **Lagos** | Nigeria | Malaria | 28.69°C | 79.1% | `0.80` |
+| **San Juan** | Puerto Rico | Dengue | 26.94°C | 75.62% | `0.77` |
+| **Havana** | Cuba | Dengue | 24.31°C | 78.67% | `0.76` |
+| **Cartagena** | Colombia | Dengue | 29.07°C | 75.29% | `0.75` |
+| **Veracruz** | Mexico | Dengue | 23.22°C | 79.05% | `0.72` |
+| **Thiruvananthapuram** | India | Dengue/Chikungunya | 28.01°C | 70.86% | `0.72` |
+| **Chennai** | India | Dengue/Chikungunya | 26.61°C | 70.43% | `0.72` |
+| **Maputo** | Mozambique | Malaria | 25.25°C | 71.81% | `0.71` |
+| **Miami** | United States | Low Baseline | 22.2°C | 80.71% | `0.67` |
+| **Ho Chi Minh City** | Vietnam | Dengue | 29.49°C | 68.19% | `0.66` |
+| **Tegucigalpa** | Honduras | Dengue | 21.6°C | 83.43% | `0.66` |
+| **Bangkok** | Thailand | Dengue | 29.37°C | 67.43% | `0.65` |
 
 ![BioWeather Global Outbreak Risk Map](docs/latest_map.png)
 
