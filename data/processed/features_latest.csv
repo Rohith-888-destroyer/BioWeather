@@ -1,48 +1,48 @@
 region_id,name,country,lat,lon,endemic_focus,mean_temp_14d,min_temp_14d,max_temp_14d,mean_humidity_14d,total_precip_14d,vectorial_capacity_proxy,breeding_site_index
-DEL,New Delhi,India,28.6139,77.209,Dengue/Chikungunya,15.27,10.7,19.7,76.62,24.3,0.0323,0.0
-BOM,Mumbai,India,19.076,72.8777,Dengue/Malaria,25.45,23.3,27.0,55.1,0.0,0.5361,0.0
-CCU,Kolkata,India,22.5726,88.3639,Dengue/Malaria,19.97,17.0,24.4,73.71,8.5,0.4697,0.0
-MAA,Chennai,India,13.0827,80.2707,Dengue/Chikungunya,26.7,26.0,27.5,71.52,16.5,0.7123,0.0
-BLR,Bengaluru,India,12.9716,77.5946,Dengue,22.8,21.4,25.0,62.52,1.5,0.537,0.0
-HYD,Hyderabad,India,17.385,78.4867,Dengue/Malaria,24.27,22.5,25.8,58.52,0.0,0.5461,0.0
-AMD,Ahmedabad,India,23.0225,72.5714,Dengue/Malaria,21.91,18.3,25.1,42.1,0.0,0.3369,0.0
-PNQ,Pune,India,18.5204,73.8567,Dengue/Zika,24.52,23.5,26.0,47.33,0.0,0.4464,0.0
-JAI,Jaipur,India,26.9124,75.7873,Dengue/Malaria,16.88,12.2,21.6,57.1,0.8,0.1585,0.0
-LKO,Lucknow,India,26.8467,80.9462,Dengue/JE,16.54,12.0,20.5,74.9,12.2,0.1735,0.0
-PAT,Patna,India,25.5941,85.1376,Dengue/Kala-azar,16.57,13.3,19.5,78.81,3.0,0.1852,0.0
-GAU,Guwahati,India,26.1445,91.7362,Malaria/JE,18.18,15.3,20.4,80.1,6.8,0.3558,0.0
-TRV,Thiruvananthapuram,India,8.5241,76.9366,Dengue/Chikungunya,28.05,27.2,29.1,72.67,19.4,0.7253,0.0
-BBI,Bhubaneswar,India,20.2961,85.8245,Malaria/Dengue,21.64,19.3,24.7,76.29,1.3,0.5951,0.0
-BKK,Bangkok,Thailand,13.7563,100.5018,Dengue,28.16,23.8,31.0,63.9,15.4,0.6373,0.0
-JKT,Jakarta,Indonesia,-6.2088,106.8456,Dengue,27.51,26.1,28.2,85.19,231.8,0.8519,2.018
-MNL,Manila,Philippines,14.5995,120.9842,Dengue,28.64,27.0,29.9,67.24,33.1,0.6668,0.031
-DAC,Dhaka,Bangladesh,23.8103,90.4125,Dengue,19.09,16.5,22.1,77.38,20.6,0.4236,0.0
-CMB,Colombo,Sri Lanka,6.9271,79.8612,Dengue,26.56,25.7,27.7,83.67,127.3,0.8319,0.973
-SGN,Ho Chi Minh City,Vietnam,10.8231,106.6297,Dengue,29.48,27.4,31.0,62.76,15.5,0.6119,0.0
-SIN,Singapore,Singapore,1.3521,103.8198,Dengue,26.48,24.3,28.2,90.29,259.8,0.8968,2.298
-RGN,Yangon,Myanmar,16.8661,96.1951,Malaria/Dengue,26.06,24.2,27.2,63.81,0.2,0.6296,0.0
-LOS,Lagos,Nigeria,6.5244,3.3792,Malaria,28.81,28.1,29.5,80.48,14.6,0.7959,0.0
-FIH,Kinshasa,DR Congo,-4.4419,15.2663,Malaria,24.91,23.3,26.9,86.1,158.6,0.8241,1.286
-NBO,Nairobi,Kenya,-1.2921,36.8219,Malaria,19.96,17.9,21.1,73.67,63.0,0.4688,0.33
-ACC,Accra,Ghana,5.6037,-0.187,Malaria,28.88,28.0,29.4,76.19,16.1,0.7526,0.0
-EBB,Kampala,Uganda,0.3476,32.5825,Malaria,22.61,21.7,23.4,81.14,103.3,0.6875,0.733
-DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,27.27,25.0,28.9,84.0,195.6,0.8397,1.656
-MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,26.23,20.6,32.3,71.52,58.3,0.7079,0.283
-ABJ,Abidjan,Cote d'Ivoire,5.36,-4.0083,Malaria,27.61,27.0,28.2,81.81,44.4,0.818,0.144
-DKR,Dakar,Senegal,14.7167,-17.4677,Malaria,23.56,21.6,26.2,53.43,6.4,0.4811,0.0
-ADD,Addis Ababa,Ethiopia,9.03,38.74,Malaria,16.4,14.9,18.7,47.1,0.0,0.0993,0.0
-MAO,Manaus,Brazil,-3.119,-60.0217,Dengue/Malaria,28.1,27.2,29.3,83.29,143.4,0.8309,1.134
-GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,28.73,24.1,32.7,77.24,41.3,0.7649,0.113
-GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.46,26.3,29.1,87.05,421.3,0.8705,3.913
-SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,26.59,25.0,27.8,76.71,50.0,0.7631,0.2
-TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.27,19.2,23.6,83.67,29.7,0.6289,0.0
-CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,29.01,28.0,29.9,75.24,6.0,0.7414,0.0
-VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,22.54,19.8,25.2,79.05,15.3,0.6662,0.0
-PTY,Panama City,Panama,8.9824,-79.5199,Dengue,28.02,26.9,29.0,77.05,36.7,0.7691,0.067
-SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,24.72,23.2,25.7,82.86,29.2,0.7876,0.0
-HAV,Havana,Cuba,23.1136,-82.3666,Dengue,23.79,21.8,26.5,79.67,72.3,0.7265,0.423
-MIA,Miami,United States,25.7617,-80.1918,Low Baseline,-181.56,-999.0,26.75,-135.02,-2916.58,0.0,0.0
-ROM,Rome,Italy,41.9028,12.4964,Low Baseline,-192.03,-999.0,12.85,-130.18,-2921.51,0.0,0.0
-TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,-194.6,-999.0,10.17,-130.6,-2925.68,0.0,0.0
-SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.15,16.8,26.3,77.0,131.3,0.6291,1.013
-CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.85,12.8,19.4,57.71,0.6,0.0,0.0
+DEL,New Delhi,India,28.6139,77.209,Dengue/Chikungunya,15.34,10.8,19.8,76.62,32.0,0.0409,0.02
+BOM,Mumbai,India,19.076,72.8777,Dengue/Malaria,25.44,23.0,27.0,55.14,0.0,0.5364,0.0
+CCU,Kolkata,India,22.5726,88.3639,Dengue/Malaria,20.06,17.0,24.4,73.76,8.5,0.4764,0.0
+MAA,Chennai,India,13.0827,80.2707,Dengue/Chikungunya,26.71,26.0,27.5,71.76,17.7,0.7147,0.0
+BLR,Bengaluru,India,12.9716,77.5946,Dengue,22.84,21.4,25.0,61.95,1.5,0.5335,0.0
+HYD,Hyderabad,India,17.385,78.4867,Dengue/Malaria,24.29,22.5,25.8,58.29,0.0,0.5443,0.0
+AMD,Ahmedabad,India,23.0225,72.5714,Dengue/Malaria,21.88,18.1,25.1,42.24,0.0,0.3369,0.0
+PNQ,Pune,India,18.5204,73.8567,Dengue/Zika,24.47,23.5,26.1,47.48,0.0,0.4469,0.0
+JAI,Jaipur,India,26.9124,75.7873,Dengue/Malaria,16.89,12.2,21.6,56.81,0.5,0.1585,0.0
+LKO,Lucknow,India,26.8467,80.9462,Dengue/JE,16.68,13.0,20.5,74.24,5.2,0.1862,0.0
+PAT,Patna,India,25.5941,85.1376,Dengue/Kala-azar,16.73,14.2,19.5,78.57,3.0,0.2023,0.0
+GAU,Guwahati,India,26.1445,91.7362,Malaria/JE,18.23,15.3,20.3,79.76,6.8,0.3588,0.0
+TRV,Thiruvananthapuram,India,8.5241,76.9366,Dengue/Chikungunya,28.04,27.2,29.1,72.38,15.7,0.7224,0.0
+BBI,Bhubaneswar,India,20.2961,85.8245,Malaria/Dengue,21.82,19.3,24.7,76.14,1.3,0.6044,0.0
+BKK,Bangkok,Thailand,13.7563,100.5018,Dengue,28.2,24.0,31.0,64.05,15.4,0.6385,0.0
+JKT,Jakarta,Indonesia,-6.2088,106.8456,Dengue,27.51,26.6,28.2,85.05,233.1,0.8505,2.031
+MNL,Manila,Philippines,14.5995,120.9842,Dengue,28.73,27.0,29.9,66.33,25.7,0.6569,0.0
+DAC,Dhaka,Bangladesh,23.8103,90.4125,Dengue,19.12,16.5,22.1,77.24,20.6,0.4252,0.0
+CMB,Colombo,Sri Lanka,6.9271,79.8612,Dengue,26.58,25.6,27.7,83.57,133.9,0.8312,1.039
+SGN,Ho Chi Minh City,Vietnam,10.8231,106.6297,Dengue,29.49,27.4,31.0,62.95,15.0,0.6136,0.0
+SIN,Singapore,Singapore,1.3521,103.8198,Dengue,26.5,24.3,28.2,90.05,266.1,0.8947,2.361
+RGN,Yangon,Myanmar,16.8661,96.1951,Malaria/Dengue,26.13,24.2,27.2,63.29,0.2,0.6253,0.0
+LOS,Lagos,Nigeria,6.5244,3.3792,Malaria,28.77,28.1,29.5,80.9,21.6,0.8007,0.0
+FIH,Kinshasa,DR Congo,-4.4419,15.2663,Malaria,24.89,23.3,26.9,86.71,189.4,0.8294,1.594
+NBO,Nairobi,Kenya,-1.2921,36.8219,Malaria,19.9,17.9,21.1,74.38,70.8,0.4688,0.408
+ACC,Accra,Ghana,5.6037,-0.187,Malaria,28.88,28.0,29.4,76.29,18.6,0.7536,0.0
+EBB,Kampala,Uganda,0.3476,32.5825,Malaria,22.58,21.7,23.4,81.14,102.3,0.6858,0.723
+DAR,Dar es Salaam,Tanzania,-6.7924,39.2083,Malaria,27.26,25.0,28.9,84.14,202.3,0.8411,1.723
+MPM,Maputo,Mozambique,-25.9692,32.5732,Malaria,26.34,20.6,32.6,70.95,55.7,0.7034,0.257
+ABJ,Abidjan,Cote d'Ivoire,5.36,-4.0083,Malaria,27.57,26.7,28.2,82.05,48.3,0.8205,0.183
+DKR,Dakar,Senegal,14.7167,-17.4677,Malaria,23.59,21.6,26.2,53.48,6.4,0.4825,0.0
+ADD,Addis Ababa,Ethiopia,9.03,38.74,Malaria,16.46,14.9,18.7,47.52,0.7,0.1047,0.0
+MAO,Manaus,Brazil,-3.119,-60.0217,Dengue/Malaria,27.98,26.6,29.3,83.81,171.1,0.8369,1.411
+GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,28.72,24.1,32.7,77.38,41.3,0.7664,0.113
+GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.42,26.0,29.1,87.38,414.0,0.8738,3.84
+SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,26.62,24.7,27.8,76.71,89.2,0.7633,0.592
+TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.23,19.2,23.6,83.38,30.2,0.6239,0.002
+CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,28.98,28.0,29.9,75.43,4.9,0.7438,0.0
+VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,22.55,19.8,25.2,79.19,15.1,0.6678,0.0
+PTY,Panama City,Panama,8.9824,-79.5199,Dengue,28.05,27.2,29.0,76.71,37.7,0.7656,0.077
+SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,24.63,22.7,25.7,82.57,36.1,0.7821,0.061
+HAV,Havana,Cuba,23.1136,-82.3666,Dengue,23.57,20.0,26.5,79.24,79.8,0.7141,0.498
+MIA,Miami,United States,25.7617,-80.1918,Low Baseline,20.63,15.6,25.6,74.67,96.5,0.5213,0.665
+ROM,Rome,Italy,41.9028,12.4964,Low Baseline,9.26,5.9,14.7,81.05,82.0,0.0,0.52
+TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,5.79,1.7,10.4,75.67,107.8,0.0,0.778
+SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.27,16.6,26.4,76.33,120.9,0.6295,0.909
+CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.76,12.8,19.4,57.9,0.6,0.0,0.0
