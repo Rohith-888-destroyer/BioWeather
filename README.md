@@ -16,15 +16,15 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 <!-- RISK_MAP_START -->
 
 ### 🌍 Real-Time Vector Transmission Risk Summary
-**Last Updated:** `2026-12-26 15:29:50 UTC`  
+**Last Updated:** `2026-12-26 19:53:38 UTC`  
 **Monitored Regions:** `47` global urban & endemic centers  
 **Project Lead & Creator:** **Rohith Ashwa Vardhan**
 
 | Outbreak Risk Tier | Region Count | Percentage |
 | :--- | :---: | :---: |
-| 🔴 **High Risk** | `19` | `40.4%` |
+| 🔴 **High Risk** | `20` | `42.6%` |
 | 🟠 **Medium Risk** | `16` | `34.0%` |
-| 🟢 **Low Risk** | `12` | `25.5%` |
+| 🟢 **Low Risk** | `11` | `23.4%` |
 
 #### 🚨 Current High-Risk Vector Transmission Zones
 
@@ -39,12 +39,13 @@ Every hour, a scheduled **GitHub Action** automatically pulls fresh global clima
 | **Colombo** | Sri Lanka | Dengue | 26.59°C | 83.52% | `0.83` |
 | **Abidjan** | Cote d'Ivoire | Malaria | 27.54°C | 82.14% | `0.82` |
 | **Lagos** | Nigeria | Malaria | 28.77°C | 81.05% | `0.81` |
-| **Santo Domingo** | Dominican Republic | Dengue | 24.72°C | 82.71% | `0.81` |
+| **Santo Domingo** | Dominican Republic | Dengue | 24.72°C | 83.29% | `0.81` |
 | **San Juan** | Puerto Rico | Dengue | 26.52°C | 77.14% | `0.78` |
 | **Accra** | Ghana | Malaria | 28.78°C | 76.86% | `0.77` |
 | **Rio de Janeiro** | Brazil | Dengue | 28.89°C | 76.48% | `0.77` |
-| **Havana** | Cuba | Dengue | 23.6°C | 80.1% | `0.75` |
+| **Cartagena** | Colombia | Dengue | 28.9°C | 75.38% | `0.76` |
 | **Thiruvananthapuram** | India | Dengue/Chikungunya | 27.96°C | 73.71% | `0.75` |
+| **Havana** | Cuba | Dengue | 23.6°C | 78.67% | `0.74` |
 | **Chennai** | India | Dengue/Chikungunya | 26.76°C | 71.43% | `0.73` |
 | **Maputo** | Mozambique | Malaria | 26.2°C | 71.19% | `0.72` |
 | **Kampala** | Uganda | Malaria | 22.52°C | 81.38% | `0.71` |

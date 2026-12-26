@@ -36,13 +36,13 @@ GIG,Rio de Janeiro,Brazil,-22.9068,-43.1729,Dengue,28.89,24.1,32.7,76.48,41.2,0.
 GYE,Guayaquil,Ecuador,-2.1894,-79.8891,Dengue,27.44,26.3,29.1,87.14,348.7,0.8714,3.187
 SJU,San Juan,Puerto Rico,18.4655,-66.1057,Dengue,26.52,23.6,27.8,77.14,49.2,0.7667,0.192
 TGU,Tegucigalpa,Honduras,14.0723,-87.1921,Dengue,21.1,18.7,23.6,83.43,26.1,0.6159,0.0
-CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,-176.63,-999.0,29.73,-134.78,-2991.97,0.0,0.0
+CTG,Cartagena,Colombia,10.391,-75.4794,Dengue,28.9,27.9,29.9,75.38,7.3,0.7443,0.0
 VER,Veracruz,Mexico,19.1738,-96.1342,Dengue,-181.76,-999.0,25.03,-133.75,-2986.14,0.0,0.0
 PTY,Panama City,Panama,8.9824,-79.5199,Dengue,-177.55,-999.0,28.46,-132.55,-2982.93,0.0,0.0
-SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,24.72,23.2,25.7,82.71,29.0,0.7863,0.0
-HAV,Havana,Cuba,23.1136,-82.3666,Dengue,23.6,20.9,26.5,80.1,66.0,0.723,0.36
-MIA,Miami,United States,25.7617,-80.1918,Low Baseline,20.65,14.9,25.6,74.1,96.9,0.5186,0.669
-ROM,Rome,Italy,41.9028,12.4964,Low Baseline,9.35,5.9,14.7,80.05,75.75,0.0,0.4575
-TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,5.7,1.8,10.4,74.52,124.4,0.0,0.944
-SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.01,16.7,26.3,76.48,128.3,0.6175,0.983
-CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.85,12.8,19.4,58.38,0.6,0.0,0.0
+SDQ,Santo Domingo,Dominican Republic,18.4861,-69.9312,Dengue,24.72,23.2,25.7,83.29,29.0,0.7918,0.0
+HAV,Havana,Cuba,23.1136,-82.3666,Dengue,23.6,20.9,26.5,78.67,66.0,0.7101,0.36
+MIA,Miami,United States,25.7617,-80.1918,Low Baseline,20.76,15.1,25.6,74.57,96.9,0.529,0.669
+ROM,Rome,Italy,41.9028,12.4964,Low Baseline,9.48,5.9,14.7,80.33,79.2,0.0,0.492
+TYO,Tokyo,Japan,35.6762,139.6503,Low Baseline,5.78,1.8,10.4,73.81,124.4,0.0,0.944
+SYD,Sydney,Australia,-33.8688,151.2093,Low Baseline,22.01,16.7,26.3,76.71,128.3,0.6194,0.983
+CAI,Cairo,Egypt,30.0444,31.2357,Low Baseline,14.91,12.8,19.4,58.76,0.6,0.0,0.0
